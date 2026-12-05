@@ -1,0 +1,1 @@
+The app logged me out for security, then texted the reset code to the phone number I changed three years ago.
